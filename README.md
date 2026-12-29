@@ -48,3 +48,10 @@ Open Edit on either card. Choose a sensor by typing its entity ID or select a su
 
 ## Upgrade from 0.1.2
 Overwrite the single JS file, edit the existing resource URL to /local/eon-next-dashboard-cards.js?v=0.2.0 and refresh. Do not add a duplicate resource. Test both editors on a private dashboard. Keep the previous JS for rollback.
+
+
+## Support development
+
+If you find these cards useful and would like to support future development, you are welcome to buy me a coffee. Contributions are entirely optional and the cards will always remain free.
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/peterbuch4)
