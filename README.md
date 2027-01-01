@@ -4,6 +4,14 @@ Two unofficial Home Assistant community cards in one installation. Track your ac
 
 **Beta:** Both visual editors have been checked in Home Assistant with sample data, but live account matching remains unverified. Compare figures with your E.ON Next account and report mismatches. Not affiliated with E.ON Next or the integration developers.
 
+## Screenshots
+
+Example data shown for illustration.
+
+| E.ON Next Account | E.ON Next Rewards |
+| :---: | :---: |
+| ![E.ON Next Account](eon-account.png) | ![E.ON Next Rewards](eon-rewards.png) |
+
 ## Installation
 
 ### HACS / Marketplace custom repository
